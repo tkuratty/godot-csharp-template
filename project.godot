@@ -1,0 +1,12 @@
+; Engine configuration file.
+; See https://docs.godotengine.org/en/stable/classes/class_projectsettings.html
+config_version=5
+
+[application]
+
+config/name="__PROJECT_NAME__"
+config/features=PackedStringArray("4.6", "C#", "Forward Plus")
+
+[dotnet]
+
+project/assembly_name="__PROJECT_NAME__"

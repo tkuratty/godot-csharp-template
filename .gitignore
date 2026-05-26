@@ -1,0 +1,38 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nupkg
+*.snupkg
+
+# dotenv
+.env
+
+# Editor
+~$*
+*~
+
+# MSBuild
+*.binlog
+
+# Test results
+[Tt]est[Rr]esult*/
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# Godot 4+
+.godot/
+.import/
+*.import
+export.cfg
+export_presets.cfg
+*.translation
+.mono/
+data_*/
